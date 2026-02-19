@@ -1,0 +1,621 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj": {},
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\Mahta.Core.ApplicationServices.csproj": {},
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj": {},
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\Mahta.Core.Domain.Toolkits.csproj": {},
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj": {},
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj": {},
+    "C:\\MicroServiceFramework\\Onion\\src\\4.EndPoints\\Mahta.EndPoints.Web\\Mahta.EndPoints.Web.csproj": {}
+  },
+  "projects": {
+    "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj": {
+      "version": "9.5.0",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj",
+        "projectName": "Mahta.Utilities",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Mahta.Extensions.Caching.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Mahta.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Mahta.Extensions.Logger.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Mahta.Extensions.ObjectMappers.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Mahta.Extensions.Serializers.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Mahta.Extensions.Translations.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Mahta.Extensions.UsersManagement.Abstractions": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\Mahta.Core.ApplicationServices.csproj": {
+      "version": "9.3.0",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\Mahta.Core.ApplicationServices.csproj",
+        "projectName": "Mahta.Core.ApplicationServices",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\Mahta.Core.ApplicationServices.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.11.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj": {
+      "version": "9.3.0",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj",
+        "projectName": "Mahta.Core.Contracts",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\Mahta.Core.Domain.Toolkits.csproj": {
+      "version": "9.4.1",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\Mahta.Core.Domain.Toolkits.csproj",
+        "projectName": "Mahta.Core.Domain.Toolkits",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\Mahta.Core.Domain.Toolkits.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj": {
+      "version": "9.3.0",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj",
+        "projectName": "Mahta.Core.Domain",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj": {
+      "version": "9.3.0",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj",
+        "projectName": "Mahta.Core.RequestResponse",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.11.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\MicroServiceFramework\\Onion\\src\\4.EndPoints\\Mahta.EndPoints.Web\\Mahta.EndPoints.Web.csproj": {
+      "version": "9.3.1",
+      "restore": {
+        "projectUniqueName": "C:\\MicroServiceFramework\\Onion\\src\\4.EndPoints\\Mahta.EndPoints.Web\\Mahta.EndPoints.Web.csproj",
+        "projectName": "Mahta.EndPoints.Web",
+        "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\4.EndPoints\\Mahta.EndPoints.Web\\Mahta.EndPoints.Web.csproj",
+        "packagesPath": "C:\\Users\\Taha\\.nuget\\packages\\",
+        "outputPath": "C:\\MicroServiceFramework\\Onion\\src\\4.EndPoints\\Mahta.EndPoints.Web\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\MicroServiceFramework\\Onion\\src\\4.EndPoints\\Mahta.EndPoints.Web\\NuGet.Config",
+          "C:\\Users\\Taha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 23.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "http://5.235.208.113:8080/DefaultCollection/_packaging/MSFramework/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\1.Utilities\\Mahta.Utilities\\Mahta.Utilities.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\Mahta.Core.ApplicationServices.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.ApplicationServices\\Mahta.Core.ApplicationServices.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Contracts\\Mahta.Core.Contracts.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\Mahta.Core.Domain.Toolkits.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain.Toolkits\\Mahta.Core.Domain.Toolkits.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.Domain\\Mahta.Core.Domain.csproj"
+              },
+              "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj": {
+                "projectPath": "C:\\MicroServiceFramework\\Onion\\src\\2.Core\\Mahta.Core.RequestResponse\\Mahta.Core.RequestResponse.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Asp.Versioning.Mvc": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.0, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.2.2, )"
+            },
+            "Microsoft.Extensions.DependencyModel": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Scrutor": {
+              "target": "Package",
+              "version": "[5.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
