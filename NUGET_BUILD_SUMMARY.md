@@ -5,7 +5,7 @@
 **Date**: February 19, 2026
 **Total Packages Created**: 44 packages
 **Local NuGet Source**: `D:\LocalNuGet`
-**Package Output**: `D:\2.GitHub\Luma\Onion\nuget-packages`
+**Package Output**: `D:\2.GitHub\Luma\nuget-packages`
 
 ## Build Order
 

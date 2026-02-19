@@ -2,7 +2,7 @@
 
 $ErrorActionPreference = "Stop"
 $BaseDir = "D:\2.GitHub\Luma"
-$OutputDir = "$BaseDir\Onion\nuget-packages"
+$OutputDir = "$BaseDir\nuget-packages"
 
 # Create output directory
 New-Item -ItemType Directory -Force -Path $OutputDir | Out-Null
