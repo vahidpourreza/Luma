@@ -6,7 +6,7 @@
 		<Nullable>enable</Nullable>
 
 		<!-- NET_VERSION.YOUR_LIBRARY_VERSION -->
-		<VersionPrefix>9.10.0</VersionPrefix>
+		<VersionPrefix>9.11.0</VersionPrefix>
 
 		<!-- Pre-release identifier -->
 		<!--<VersionSuffix>alpha</VersionSuffix>-->
@@ -17,16 +17,14 @@
 		<Description> Luma Core Domain </Description>
 		<RepositoryUrl>https://Luma.Pro</RepositoryUrl>
 		<PackageIcon>icon.png</PackageIcon>
-		<PackageLicenseFile>License.txt</PackageLicenseFile>
-		<PackageReadmeFile>README.md</PackageReadmeFile>
+		
+		
 	</PropertyGroup>
 
 
 
 	<ItemGroup>
 		<None Include="..\..\..\..\icon.png" Pack="true" PackagePath="" />
-		<None Include="License.txt" Pack="true" Visible="false" PackagePath="" />
-		<None Include="docs\README.md" Pack="true" PackagePath="\"/>
 	</ItemGroup>
 
 

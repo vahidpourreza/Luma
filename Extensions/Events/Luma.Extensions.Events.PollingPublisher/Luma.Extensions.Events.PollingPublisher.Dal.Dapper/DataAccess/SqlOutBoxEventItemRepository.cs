@@ -32,7 +32,10 @@ public class SqlOutBoxEventItemRepository : IOutBoxEventItemRepository
         try
         {
             var result = _dbConnection.Query<OutBoxEventItem>(_options.SelectCommand, new { Count = maxCount }).ToList();
-            _logger.LogDebug("{Count} of event fetched for sending from service {ApplicaitonName} at {DateTime}", result.Count, _options.ApplicationName, DateTime.Now);
+            if (result.Count > 0)
+            {
+                _logger.LogDebug("{Count} of event fetched for sending from service {ApplicaitonName} at {DateTime}", result.Count, _options.ApplicationName, DateTime.Now);
+            }
             return result;
         }
         catch (Exception ex)
@@ -68,4 +71,3 @@ public class SqlOutBoxEventItemRepository : IOutBoxEventItemRepository
     #endregion
 
 }
-

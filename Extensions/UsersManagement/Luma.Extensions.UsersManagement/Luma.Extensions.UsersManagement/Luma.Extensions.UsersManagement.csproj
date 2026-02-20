@@ -17,16 +17,14 @@
 		<Description> Luma Extensions UsersManagement </Description>
 		<RepositoryUrl>https://Luma.Pro</RepositoryUrl>
 		<PackageIcon>icon.png</PackageIcon>
-		<PackageLicenseFile>License.txt</PackageLicenseFile>
-		<PackageReadmeFile>README.md</PackageReadmeFile>
+		
+		
 	</PropertyGroup>
 
 
 
 	<ItemGroup>
 		<None Include="..\..\..\..\icon.png" Pack="true" PackagePath="" />
-		<None Include="License.txt" Pack="true" Visible="false" PackagePath="" />
-		<None Include="docs\README.md" Pack="true" PackagePath="\" />
 	</ItemGroup>
 	
 	

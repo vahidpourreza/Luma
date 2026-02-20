@@ -1,5 +1,6 @@
 ﻿using Luma.Core.Contracts.ApplicationServices.Events;
 using Luma.EndPoints.Web.Extensions;
+using Luma.Extensions.Serializers.Abstractions;
 using Luma.Utilities;
 using Microsoft.AspNetCore.Mvc;
 using System.Net;
@@ -14,6 +15,18 @@ public class BaseController : Controller
     protected IEventDispatcher EventDispatcher => HttpContext.EventDispatcher();
     protected LumaServices LumaApplicationContext => HttpContext.LumaApplicationContext();
 
+    public IActionResult Excel<T>(List<T> list)
+    {
+        var serializer = (IExcelSerializer)HttpContext.RequestServices.GetRequiredService(typeof(IExcelSerializer));
+        var bytes = serializer.ListToExcelByteArray(list);
+        return File(bytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+    }
+    public IActionResult Excel<T>(List<T> list, string fileName)
+    {
+        var serializer = (IExcelSerializer)HttpContext.RequestServices.GetRequiredService(typeof(IExcelSerializer));
+        var bytes = serializer.ListToExcelByteArray(list);
+        return File(bytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", $"{fileName}.xlsx");
+    }
 
     protected async Task<IActionResult> Create<TCommand, TCommandResult>(TCommand command) where TCommand : class, ICommand<TCommandResult>
     {

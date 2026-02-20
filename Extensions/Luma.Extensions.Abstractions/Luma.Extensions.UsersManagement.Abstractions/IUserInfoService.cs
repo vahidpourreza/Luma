@@ -15,13 +15,7 @@ public interface IUserInfoService
     // New methods for custom claims
     string GetMobile();
     string GetEmail();
-    string GetTenantId();
-    string GetTenantName();
-    string GetCenterId();
-    string GetCenterName();
-    string GetBrokerName();
-    string GetBrokerId();
-    string GetFullName();
+
 }
 
 

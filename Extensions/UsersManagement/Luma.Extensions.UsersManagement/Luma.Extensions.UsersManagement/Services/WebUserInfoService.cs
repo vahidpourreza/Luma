@@ -49,26 +49,6 @@ public class WebUserInfoService(IHttpContextAccessor httpContextAccessor, IOptio
     public string GetEmail()
         => GetClaimOrDefault("email", _configuration.DefaultEmail);
 
-    public string GetBrokerName()
-        => GetClaimOrDefault("brokername", _configuration.DefaultBrokerName);
-
-    public string GetBrokerId()
-        => GetClaimOrDefault("brokerid", _configuration.DefaultBrokerId);
-
-    public string GetFullName()
-        => GetClaimOrDefault("fullname", _configuration.DefaultFullName);
-
-    public string GetTenantId()
-        => GetClaimOrDefault("tenantid", _configuration.DefaultCompanyId);
-
-    public string GetTenantName()
-        => GetClaimOrDefault("tenantname", _configuration.DefaultCompanyId);
-
-    public string GetCenterId()
-        => GetClaimOrDefault("centerid", _configuration.DefaultCompanyId);
-
-    public string GetCenterName()
-        => GetClaimOrDefault("centername", _configuration.DefaultCompanyId);
 
     private string GetClaimOrDefault(string claimType, string defaultValue)
         => httpContextAccessor.HttpContext?.User?.GetClaim(claimType) ?? defaultValue;

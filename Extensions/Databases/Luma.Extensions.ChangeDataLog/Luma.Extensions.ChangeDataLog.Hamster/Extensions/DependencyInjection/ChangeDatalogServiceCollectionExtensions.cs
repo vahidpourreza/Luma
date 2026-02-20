@@ -4,21 +4,21 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace Luma.Extensions.DependencyInjection;
 
-public static class changeeDatalogServiceCollectionExtensions
+public static class ChangeDataLogServiceCollectionExtensions
 {
-    public static IServiceCollection AddLumaHamsterChangeDatalog(this IServiceCollection services, IConfiguration configuration)
+    public static IServiceCollection AddLumaHamsterChangeDataLog(this IServiceCollection services, IConfiguration configuration)
     {
         services.Configure<ChangeDataLogHamsterOptions>(configuration);
         return services;
     }
 
-    public static IServiceCollection AddLumaHamsterChangeDatalog(this IServiceCollection services, IConfiguration configuration, string sectionName)
+    public static IServiceCollection AddLumaHamsterChangeDataLog(this IServiceCollection services, IConfiguration configuration, string sectionName)
     {
-        services.AddLumaHamsterChangeDatalog(configuration.GetSection(sectionName));
+        services.AddLumaHamsterChangeDataLog(configuration.GetSection(sectionName));
         return services;
     }
 
-    public static IServiceCollection AddLumaHamsterChangeDatalog(this IServiceCollection services, Action<ChangeDataLogHamsterOptions> setupAction)
+    public static IServiceCollection AddLumaHamsterChangeDataLog(this IServiceCollection services, Action<ChangeDataLogHamsterOptions> setupAction)
     {
         services.Configure(setupAction);
         return services;

@@ -12,9 +12,5 @@ public sealed class UserManagementOptions
     // Defaults for new custom claims
     public string DefaultMobile { get; set; } = "UnknownMobile";
     public string DefaultEmail { get; set; } = "UnknownEmail";
-    public string DefaultCompanyId { get; set; } = "UnknownCompanyId";
-    public string DefaultCompanyName { get; set; } = "UnknownCompanyName";
-    public string DefaultBrokerName { get; set; } = "UnknownBrokerName";
-    public string DefaultBrokerId { get; set; } = "UnknownBrokerId";
-    public string DefaultFullName { get; set; } = "UnknownFullName";
+
 }

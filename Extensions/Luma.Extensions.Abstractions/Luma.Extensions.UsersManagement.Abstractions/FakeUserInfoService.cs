@@ -68,39 +68,6 @@ public class FakeUserInfoService : IUserInfoService
         return "fake@gmail.com";
     }
 
-    public string GetTenantId()
-    {
-        return "999";
-    }
-
-    public string GetTenantName()
-    {
-        return "FakeCompanyName";
-    }
-
-    public string GetBrokerName()
-    {
-        return "FakeBrokerName";
-    }
-
-    public string GetBrokerId()
-    {
-        return "888";
-    }
-
-    public string GetFullName()
-    {
-        return "Fake Full Name";
-    }
-    public string GetCenterId()
-    {
-        return "-2";
-    }
-
-    public string GetCenterName()
-    {
-        return "Fake Center Name";
-    }
 }
 
 

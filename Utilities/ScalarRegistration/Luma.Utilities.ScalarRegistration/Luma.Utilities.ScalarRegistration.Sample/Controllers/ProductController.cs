@@ -1,8 +1,10 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 namespace Luma.Utilities.ScalarRegistration.Sample.Controllers;
 
 [ApiController]
+[Authorize]
 [Route("[controller]")]
 public class ProductController : ControllerBase
 {

@@ -6,22 +6,22 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace Luma.Extensions.DependencyInjection;
 
-public static class changeDatalogServiceCollectionExtensions
+public static class ChangeDataLogServiceCollectionExtensions
 {
-    public static IServiceCollection AddLumaChangeDatalogDalSql(this IServiceCollection services, IConfiguration configuration)
+    public static IServiceCollection AddLumaChangeDataLogDalSql(this IServiceCollection services, IConfiguration configuration)
     {
         services.AddScoped<IEntityChangeInterceptorItemRepository, DapperEntityChangeInterceptorItemRepository>();
         services.Configure<ChangeDataLogSqlOptions>(configuration);
         return services;
     }
 
-    public static IServiceCollection AddLumaChangeDatalogDalSql(this IServiceCollection services, IConfiguration configuration, string sectionName)
+    public static IServiceCollection AddLumaChangeDataLogDalSql(this IServiceCollection services, IConfiguration configuration, string sectionName)
     {
-        services.AddLumaChangeDatalogDalSql(configuration.GetSection(sectionName));
+        services.AddLumaChangeDataLogDalSql(configuration.GetSection(sectionName));
         return services;
     }
 
-    public static IServiceCollection AddLumaChangeDatalogDalSql(this IServiceCollection services, Action<ChangeDataLogSqlOptions> setupAction)
+    public static IServiceCollection AddLumaChangeDataLogDalSql(this IServiceCollection services, Action<ChangeDataLogSqlOptions> setupAction)
     {
         services.AddScoped<IEntityChangeInterceptorItemRepository, DapperEntityChangeInterceptorItemRepository>();
         services.Configure(setupAction);
